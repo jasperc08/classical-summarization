@@ -1,0 +1,142 @@
+[
+  {
+    "source_id": "grc_tlg0006.tlg007",
+    "target_language": "grc",
+    "title": "Hecuba",
+    "baseline_run_id": "b6504351c62c23012f2f496389db69dc47b95fdece241a12635d15a9eda8d0c7",
+    "selection_reason": "Infinitive and finite verb clash in the revenge scene."
+  },
+  {
+    "source_id": "grc_tlg0019.tlg003",
+    "target_language": "la",
+    "title": "Clouds",
+    "baseline_run_id": "8088c8194f43c91bfa87858c83953af908ed6b85bd70096606c6079d069e96bf",
+    "selection_reason": "The invented Latin name for the Thinkery and the expression for debts are awkward."
+  },
+  {
+    "source_id": "grc_tlg0019.tlg011",
+    "target_language": "la",
+    "title": "Wealth",
+    "baseline_run_id": "ed22eff3b17f1ea40535cbf4d79df88e0e525eb6d491236bd1e57999525f31c1",
+    "selection_reason": "Faulty agreement in divitias … distributum despite relatively strong coverage."
+  },
+  {
+    "source_id": "grc_tlg0059.tlg002",
+    "target_language": "grc",
+    "title": "Apology",
+    "baseline_run_id": "a32564cccb4c4c1d4c20c6e18c35af8deb3039957208f5dfb9e6c56a6d6d9126",
+    "selection_reason": "The oracle sentence makes it difficult to tell whom the god calls wisest."
+  },
+  {
+    "source_id": "grc_register_galitza",
+    "target_language": "grc",
+    "title": "Summons to the metropolitan of Galitza",
+    "baseline_run_id": "f6d4b46c56853c4bb3a4dfcfbd632d7c290a96babce1ab41145b15702fc06c8c",
+    "selection_reason": "The summons ends with a dangling participial construction and implies personal restoration."
+  },
+  {
+    "source_id": "la_phi1017.phi001",
+    "target_language": "la",
+    "title": "Hercules Furens",
+    "baseline_run_id": "5a65f2643f6802aa463e107ff0c0ff0994b6274649a4fd135cf01ca098836534",
+    "selection_reason": "Agreement problems in invisa and furentem despite full assessed faithfulness."
+  },
+  {
+    "source_id": "la_phi0119.phi013",
+    "target_language": "grc",
+    "title": "Mostellaria",
+    "baseline_run_id": "b6d0c2fdbb1c1b74c5d8f9e8746fdb9807dd4bfdaeaf02d7b533a69d3fb82e91",
+    "selection_reason": "An abrupt change of subject and mixed register accompany low coverage."
+  },
+  {
+    "source_id": "la_phi0119.phi016",
+    "target_language": "grc",
+    "title": "Pseudolus",
+    "baseline_run_id": "a2e4294cd6dc0c7b35e1940d0e3c3235ecb090c5fd2cee310567c8a650e7d9f1",
+    "selection_reason": "Awkward diction and inflection accompany a mistaken identification of Simia."
+  },
+  {
+    "source_id": "la_phi1017.phi006",
+    "target_language": "grc",
+    "title": "Oedipus",
+    "baseline_run_id": "3306e057cdfc2dc6e0555590c9329f30b99a0eb39c0a77848ca6cdbaa4af5af1",
+    "selection_reason": "Lowest assessed faithfulness in the baseline; the summary substitutes hanging for Jocasta’s stabbing."
+  },
+  {
+    "source_id": "la_phi1017.phi002",
+    "target_language": "grc",
+    "title": "Troades",
+    "baseline_run_id": "b3418d15a026ab115a74170e9314f8e789f58286c57847ddf7aae90a1ccf6058",
+    "selection_reason": "Lowest baseline coverage despite 5/5 fluency; Odysseus is incorrectly made to throw Astyanax."
+  },
+  {
+    "source_id": "la_phi1017.phi004",
+    "target_language": "grc",
+    "title": "Medea",
+    "baseline_run_id": "3be218788d39b8fe3bb8ad6148311351d835a2f3d68245303ee84f8daaf8bfc4",
+    "selection_reason": "Modern royal vocabulary and awkward expression of Jason’s suffering."
+  },
+  {
+    "source_id": "la_phi1017.phi005",
+    "target_language": "grc",
+    "title": "Phaedra",
+    "baseline_run_id": "44f235c97f517b933f9a743879362ef7e3127ad7dc81ba92399d3e942c815db9",
+    "selection_reason": "An unattached participle and verb government obscure the invocation of Poseidon."
+  },
+  {
+    "source_id": "la_phi1017.phi006",
+    "target_language": "la",
+    "title": "Oedipus",
+    "baseline_run_id": "73a4328a260ad3099288b4c4aeed3bd634c6ddd56c4926c983980395b16b4c7b",
+    "selection_reason": "Case and agreement problems in the parentage and necromancy clauses."
+  },
+  {
+    "source_id": "la_phi1017.phi007",
+    "target_language": "grc",
+    "title": "Agamemnon",
+    "baseline_run_id": "6fab78779948679e498dda6466a6c1dc08c96d2815770f9a5ed933fba827166c",
+    "selection_reason": "Wrong article gender for eidolon and mixed modern and ancient register."
+  },
+  {
+    "source_id": "la_phi1017.phi008",
+    "target_language": "grc",
+    "title": "Thyestes",
+    "baseline_run_id": "95022adb996f730a6da298821a338135afa0c297ce005a7d4d53e0693ea59c4c",
+    "selection_reason": "Broken coordination in the account of preparing the feast."
+  },
+  {
+    "source_id": "la_phi0119.phi005",
+    "target_language": "grc",
+    "title": "Captivi",
+    "baseline_run_id": "742a2d34f38189a36a0026580cb688de7747c0038a52dc9ff575400129582338",
+    "selection_reason": "Modern vocabulary and a redundant construction in the account of the sale."
+  },
+  {
+    "source_id": "la_phi0119.phi010",
+    "target_language": "grc",
+    "title": "Menaechmi",
+    "baseline_run_id": "45b9823f47b5e5de50dc5af51b792b7edeb5f345faa1bcb8336bb18ca7f86f27",
+    "selection_reason": "Incorrect case for the servant’s name in an identity-sensitive narrative."
+  },
+  {
+    "source_id": "la_phi0119.phi012",
+    "target_language": "grc",
+    "title": "Miles Gloriosus",
+    "baseline_run_id": "5878c4f43ceb9e8c33d6f11ec64514dae0f581f8da06f75947f0e13188a6f9a4",
+    "selection_reason": "Modern possessive morphology and incorrect case after a preposition."
+  },
+  {
+    "source_id": "grc_tlg0059.tlg001",
+    "target_language": "en",
+    "title": "Euthyphro",
+    "baseline_run_id": "d14d3ba1cc80ef0f3a5f51460b797da3976b245830f316556f8a495257f3066a",
+    "selection_reason": "Only 3/10 coverage despite fluent, factually supported prose; most of the definitional argument disappears."
+  },
+  {
+    "source_id": "la_phi1017.phi002",
+    "target_language": "en",
+    "title": "Troades",
+    "baseline_run_id": "e43f1e5b1a12231279330044fbe7dce792686990f1fdf42768febbdb5580b90f",
+    "selection_reason": "Fluent but only 3.5/12 coverage and the wrong agent for the fall; pairs with the Greek output of the same play."
+  }
+]
